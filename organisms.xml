@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organisms>
+  <organism>
+    <name>Bacteria</name>
+    <scientificName>Escherichia coli</scientificName>
+    <kingdom>Monera</kingdom>
+    <type>Prokaryote</type>
+  </organism>
+  <organism>
+    <name>Amoeba</name>
+    <scientificName>Amoeba proteus</scientificName>
+    <kingdom>Protista</kingdom>
+    <type>Unicellular Eukaryote</type>
+  </organism>
+  <organism>
+    <name>Mushroom</name>
+    <scientificName>Agaricus bisporus</scientificName>
+    <kingdom>Fungi</kingdom>
+    <type>Heterotroph</type>
+  </organism>
+  <organism>
+    <name>Mango</name>
+    <scientificName>Mangifera indica</scientificName>
+    <kingdom>Plantae</kingdom>
+    <type>Autotroph</type>
+  </organism>
+  <organism>
+    <name>Human</name>
+    <scientificName>Homo sapiens</scientificName>
+    <kingdom>Animalia</kingdom>
+    <type>Vertebrate</type>
+  </organism>
+  <organism>
+    <name>Tiger</name>
+    <scientificName>Panthera tigris</scientificName>
+    <kingdom>Animalia</kingdom>
+    <type>Vertebrate</type>
+  </organism>
+</organisms>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BioLearn - Classification</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>BioLearn</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="classification.html">Classification</a>
+    <a href="diagrams.html">Diagrams</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+    <button onclick="changeTheme()">Theme</button>
+  </nav>
+</header>
+<main>
+  <h2>Classification of Organisms</h2>
+  <section>
+    <h3>Taxonomic Hierarchy</h3>
+    <ol>
+      <li>Kingdom</li>
+      <li>Phylum</li>
+      <li>Class</li>
+      <li>Order</li>
+      <li>Family</li>
+      <li>Genus</li>
+      <li>Species</li>
+    </ol>
+  </section>
+  <section>
+    <h3>Organisms (loaded from XML)</h3>
+    <p id="xmlStatus"></p>
+    <input type="text" id="search" placeholder="Search organism / kingdom..." onkeyup="searchTable()">
+    <table id="orgTable">
+      <caption>Table 1: Classification of some organisms</caption>
+      <tr>
+        <th>Name</th>
+        <th>Scientific Name</th>
+        <th>Kingdom</th>
+        <th>Type</th>
+      </tr>
+    </table>
+  </section>
+</main>
+<footer>
+  <p>Soham Sharma | BTTC26O1126 | Web Technology Lab 34261107</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

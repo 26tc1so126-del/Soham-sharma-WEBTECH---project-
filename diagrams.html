@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BioLearn - Diagrams</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>BioLearn</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="classification.html">Classification</a>
+    <a href="diagrams.html">Diagrams</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+    <button onclick="changeTheme()">Theme</button>
+  </nav>
+</header>
+<main>
+  <h2>Biological Diagrams</h2>
+  <section class="row">
+    <figure>
+      <svg viewBox="0 0 240 200" width="240">
+        <ellipse cx="120" cy="100" rx="105" ry="80" fill="#c8e6c9" stroke="#2e7d32" stroke-width="3"/>
+        <circle id="nucleus" cx="120" cy="100" r="28" fill="#ffcc80" stroke="#e65100" onclick="nucleusClick()"/>
+        <ellipse cx="60" cy="70" rx="14" ry="8" fill="#90caf9"/>
+        <ellipse cx="180" cy="130" rx="14" ry="8" fill="#90caf9"/>
+      </svg>
+      <figcaption>Fig.1: Basic animal cell (click the nucleus)</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 240 200" width="240">
+        <rect x="80" y="10" width="80" height="28" fill="#a5d6a7"/>
+        <text x="100" y="29">Kingdom</text>
+        <rect x="80" y="50" width="80" height="28" fill="#a5d6a7"/>
+        <text x="105" y="69">Phylum</text>
+        <rect x="80" y="90" width="80" height="28" fill="#a5d6a7"/>
+        <text x="108" y="109">Class</text>
+        <rect x="80" y="130" width="80" height="28" fill="#a5d6a7"/>
+        <text x="108" y="149">Order</text>
+        <rect x="80" y="170" width="80" height="28" fill="#a5d6a7"/>
+        <text x="105" y="189">Species</text>
+      </svg>
+      <figcaption>Fig.2: Taxonomic hierarchy</figcaption>
+    </figure>
+  </section>
+  <p id="diagramInfo">Click the nucleus in Fig.1 to learn about it.</p>
+</main>
+<footer>
+  <p>Soham Sharma | BTTC26O1126 | Web Technology Lab 34261107</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

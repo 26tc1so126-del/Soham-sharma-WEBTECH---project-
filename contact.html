@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BioLearn - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>BioLearn</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="classification.html">Classification</a>
+    <a href="diagrams.html">Diagrams</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+    <button onclick="changeTheme()">Theme</button>
+  </nav>
+</header>
+<main>
+  <h2>Feedback Form</h2>
+  <form id="contactForm" onsubmit="return validateForm()">
+    <label>Name</label>
+    <input type="text" id="name">
+    <span class="err" id="nameErr"></span>
+    <label>Email</label>
+    <input type="text" id="email">
+    <span class="err" id="emailErr"></span>
+    <label>Class</label>
+    <select id="level">
+      <option value="">-- Select --</option>
+      <option>9th</option>
+      <option>10th</option>
+      <option>11th</option>
+      <option>12th</option>
+    </select>
+    <span class="err" id="levelErr"></span>
+    <label>Message</label>
+    <textarea id="msg" rows="4"></textarea>
+    <span class="err" id="msgErr"></span>
+    <button type="submit">Send</button>
+  </form>
+  <p id="formOk" class="ok"></p>
+</main>
+<footer>
+  <p>Soham Sharma | BTTC26O1126 | Web Technology Lab 34261107</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

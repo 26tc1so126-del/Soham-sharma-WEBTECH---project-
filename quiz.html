@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BioLearn - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>BioLearn</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="classification.html">Classification</a>
+    <a href="diagrams.html">Diagrams</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+    <button onclick="changeTheme()">Theme</button>
+  </nav>
+</header>
+<main>
+  <h2>Knowledge Test</h2>
+  <form id="quizForm">
+    <p>1. Which kingdom has bacteria?</p>
+    <input type="radio" name="q1" value="a"> Monera
+    <input type="radio" name="q1" value="b"> Fungi
+    <input type="radio" name="q1" value="c"> Plantae
+    <p>2. Basic unit of life is?</p>
+    <input type="radio" name="q2" value="a"> Tissue
+    <input type="radio" name="q2" value="b"> Cell
+    <input type="radio" name="q2" value="c"> Organ
+    <p>3. Mushroom belongs to?</p>
+    <input type="radio" name="q3" value="a"> Plantae
+    <input type="radio" name="q3" value="b"> Protista
+    <input type="radio" name="q3" value="c"> Fungi
+    <p>4. Smallest taxonomic rank is?</p>
+    <input type="radio" name="q4" value="a"> Species
+    <input type="radio" name="q4" value="b"> Genus
+    <input type="radio" name="q4" value="c"> Family
+    <p>5. Amoeba belongs to?</p>
+    <input type="radio" name="q5" value="a"> Animalia
+    <input type="radio" name="q5" value="b"> Protista
+    <input type="radio" name="q5" value="c"> Monera
+  </form>
+  <br>
+  <button onclick="checkQuiz()">Submit Quiz</button>
+  <p id="result"></p>
+</main>
+<footer>
+  <p>Soham Sharma | BTTC26O1126 | Web Technology Lab 34261107</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
